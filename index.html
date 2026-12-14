@@ -2,172 +2,536 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Profissional de Fisioterapia Vitoria Raiane Scheffler | Presidente Lucena</title>
-    <meta name="description" content="Profissional de Fisioterapia Vitoria Raiane Scheffler em Presidente Lucena, Rio Grande do Sul, especializada em reabilitação, dor lombar e pilates. Agende sua consulta.">
+    <!-- SEO principal -->
+    <title>Fisioterapeuta em Ivoti (RS) | Vitória Scheffler – Fisioterapia Domiciliar</title>
+    <meta name="description" content="Fisioterapia domiciliar em Ivoti, Dois Irmãos, Estância Velha, Presidente Lucena, Lindolfo Collor e Linha Nova com a fisioterapeuta Vitória Scheffler, especialista em Traumato-Ortopedia. Pós-operatório, dores, reabilitação e Pilates.">
+    <meta name="author" content="Vitória Raiane Scheffler">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://fisiovs.digitalvs.com.br/">
+    <meta name="theme-color" content="#182134">
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="FisioVS | Fisioterapia Humanizada">
-    <meta property="og:description" content="Cuidado individualizado para sua saúde e qualidade de vida.">
+    <!-- SEO local -->
+    <meta name="geo.region" content="BR-RS">
+    <meta name="geo.placename" content="Ivoti">
+
+    <!-- Google Search Console: cole aqui a meta tag de verificação, se escolher esse método
+    <meta name="google-site-verification" content="SEU_CODIGO_AQUI">
+    -->
+
+    <!-- Open Graph (WhatsApp, Facebook, Instagram, LinkedIn) -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="FisioVS – Vitória Scheffler">
+    <meta property="og:url" content="https://fisiovs.digitalvs.com.br/">
+    <meta property="og:title" content="Vitória Scheffler | Fisioterapia domiciliar em Ivoti e região">
+    <meta property="og:description" content="Atendimento fisioterapêutico em casa: ortopedia, pós-operatório, reabilitação funcional e Pilates. Agende pelo WhatsApp.">
+    <meta property="og:image" content="https://fisiovs.digitalvs.com.br/assets/img/opt/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Vitória Scheffler, fisioterapeuta, com jaleco branco">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Ícones -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="assets/img/opt/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/img/opt/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="icon" href="assets/img/logo_3.png" type="image/png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preload" as="image" href="assets/img/opt/vitoria-scheffler-fisioterapeuta-818.webp" type="image/webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Dados estruturados: ajudam o Google a entender quem é, o que faz e onde atende -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Physiotherapy",
+          "@id": "https://fisiovs.digitalvs.com.br/#clinica",
+          "name": "FisioVS – Vitória Scheffler Fisioterapia",
+          "alternateName": "FisioVS",
+          "description": "Fisioterapia domiciliar em Ivoti, Dois Irmãos, Estância Velha, Presidente Lucena, Lindolfo Collor, Linha Nova e região: fisioterapia ortopédica, pós-operatório, reabilitação funcional e Pilates.",
+          "url": "https://fisiovs.digitalvs.com.br/",
+          "image": "https://fisiovs.digitalvs.com.br/assets/img/opt/og-image.jpg",
+          "logo": "https://fisiovs.digitalvs.com.br/assets/img/opt/icon-512.png",
+          "telephone": "+55-51-9667-7041",
+          "email": "vitoria.scheffler.048@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ivoti",
+            "addressRegion": "RS",
+            "addressCountry": "BR"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Ivoti, RS" },
+            { "@type": "City", "name": "Dois Irmãos, RS" },
+            { "@type": "City", "name": "Estância Velha, RS" },
+            { "@type": "City", "name": "Presidente Lucena, RS" },
+            { "@type": "City", "name": "Lindolfo Collor, RS" },
+            { "@type": "City", "name": "Linha Nova, RS" }
+          ],
+          "availableService": [
+            { "@type": "MedicalTherapy", "name": "Fisioterapia ortopédica" },
+            { "@type": "MedicalTherapy", "name": "Reabilitação funcional" },
+            { "@type": "MedicalTherapy", "name": "Fisioterapia pós-operatória" },
+            { "@type": "ExercisePlan", "name": "Pilates" }
+          ],
+          "sameAs": ["https://instagram.com/fisio_scheffler"],
+          "founder": { "@id": "https://fisiovs.digitalvs.com.br/#vitoria" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://fisiovs.digitalvs.com.br/#vitoria",
+          "name": "Vitória Raiane Scheffler",
+          "jobTitle": "Fisioterapeuta",
+          "image": "https://fisiovs.digitalvs.com.br/assets/img/opt/vitoria-scheffler-fisioterapeuta-818.jpg",
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Universidade Federal do Rio Grande do Norte" },
+            { "@type": "CollegeOrUniversity", "name": "Pontifícia Universidade Católica do Paraná" }
+          ],
+          "knowsAbout": ["Fisioterapia Traumato-Ortopédica", "Reabilitação musculoesquelética", "Massoterapia", "Pilates"],
+          "sameAs": ["https://instagram.com/fisio_scheffler"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://fisiovs.digitalvs.com.br/#site",
+          "url": "https://fisiovs.digitalvs.com.br/",
+          "name": "FisioVS – Vitória Scheffler",
+          "inLanguage": "pt-BR"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Preciso de encaminhamento médico para fazer fisioterapia?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Não. O fisioterapeuta tem autonomia para avaliar e tratar. Se você tiver exames, laudos ou orientações do seu médico, eles ajudam a montar o tratamento — tenha-os em mãos na primeira consulta." }
+            },
+            {
+              "@type": "Question",
+              "name": "Como funciona o atendimento domiciliar?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Você agenda pelo WhatsApp e a fisioterapeuta vai até a sua casa em Ivoti ou região. A primeira sessão é uma avaliação completa; a partir dela é definido um plano de tratamento individual." }
+            },
+            {
+              "@type": "Question",
+              "name": "O que acontece na primeira consulta?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Uma conversa sobre seu histórico e queixa, análise de exames, se houver, e testes de movimento, força e dor. Ao final você recebe a explicação do que foi encontrado e a proposta de tratamento." }
+            },
+            {
+              "@type": "Question",
+              "name": "Quais regiões são atendidas?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Ivoti, Dois Irmãos, Estância Velha, Presidente Lucena, Lindolfo Collor, Linha Nova e região. Envie uma mensagem pelo WhatsApp informando seu endereço para confirmar a disponibilidade." }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 
-<!-- HEADER -->
-<header class="header">
-    <div class="container header-flex">
-        <h1 class="logo">Fisio<span>VS</span></h1>
+<!-- Sprite de ícones (SVG inline, sem dependências externas) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36A9.42 9.42 0 0 1 2.6 12.05c0-5.2 4.24-9.45 9.46-9.45a9.4 9.4 0 0 1 6.68 2.77 9.4 9.4 0 0 1 2.77 6.69c0 5.21-4.24 9.45-9.45 9.45m8.04-17.49A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.79.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.6l6.01-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.25 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.03"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></g></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14 -1.5 7 5-3 5 3-1.5-7"/></g></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-6-2.4l-3.6-3.6a2 2 0 0 1 2.8-2.8L7 15"/></g></symbol>
+    <symbol id="i-bone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.7-.6 2.6-.5a2.5 2.5 0 1 0-1.6-4.5 2.5 2.5 0 1 0-4.5-1.6c.1.9.2 1.9-.5 2.6l-6.9 6.9c-.7.7-1.7.6-2.6.5a2.5 2.5 0 1 0 1.6 4.5 2.5 2.5 0 1 0 4.5 1.6c-.1-.9-.2-1.9.5-2.6z"/></g></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="m7 22 3-7 2.5 2.5V22"/><path d="m10 15 1-6 4 3 3 1"/><path d="M6 12l2-3h3"/></g></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></g></symbol>
+    <symbol id="i-pilates" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M4 21h16"/><path d="M6 17c2-1 4-4 6-8 2 4 4 7 6 8"/><path d="M8 11h8"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+</svg>
 
-        <nav id="menu" aria-label="Menu principal">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- CABEÇALHO -->
+<header class="header" id="topo">
+    <div class="container header__inner">
+        <a href="#topo" class="brand" aria-label="FisioVS – página inicial">
+            <img src="assets/img/opt/logo-vs-teal.png" alt="" width="34" height="46" class="brand__mark">
+            <span class="brand__text">
+                <strong>Vitória Scheffler</strong>
+                <small>Fisioterapeuta</small>
+            </span>
+        </a>
+
+        <nav class="nav" id="menu" aria-label="Menu principal">
             <a href="#sobre">Sobre</a>
-            <a href="#servicos">Serviços</a>
+            <a href="#atendimentos">Atendimentos</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#regiao">Região</a>
+            <a href="#duvidas">Dúvidas</a>
             <a href="#contato">Contato</a>
+            <a href="https://wa.me/555196677041?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+               class="btn btn--primary btn--sm nav__cta" target="_blank" rel="noopener" data-track="whatsapp-menu">
+                Agendar avaliação
+            </a>
         </nav>
 
-        <button id="menu-btn" aria-label="Abrir menu">☰</button>
+        <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+        </button>
     </div>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-    <div class="hero-wrapper">
-        <div class="hero-content reveal">
-            <h2>
-                Cuidando do seu corpo com <strong>excelência</strong>
-            </h2>
+<main id="conteudo">
 
-            <p>
-                Atendimento fisioterapêutico humanizado, focado na sua recuperação,
-                funcionalidade e qualidade de vida.
-            </p>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <p class="eyebrow">
+                    <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>
+                    Atendimento domiciliar · Ivoti e região
+                </p>
 
-            <a href="#contato" class="btn">
-                Agendar atendimento
-            </a>
-        </div>
+                <h1 class="hero__title">
+                    Fisioterapia em Ivoti, <em>no conforto da sua casa</em>
+                </h1>
 
-        <div class="hero-image reveal">
-            <img
-                src="assets/img/foto_vih.jpg"
-                alt="Vitoria Raiane Scheffler, fisioterapeuta especializada em reabilitação musculoesquelética"
-            >
-        </div>
-    </div>
-</section>
+                <p class="hero__lead">
+                    Sou a <strong>Vitória Scheffler</strong>, fisioterapeuta especialista em
+                    Traumato-Ortopedia. Cuido da sua recuperação com avaliação detalhada,
+                    tratamento baseado em evidências e atenção individual em cada sessão.
+                </p>
 
-<!-- SOBRE -->
-<section id="sobre" class="container sobre reveal">
-    <div class="sobre-texto">
-        <h2>Sobre mim</h2>
+                <div class="hero__actions">
+                    <a href="https://wa.me/555196677041?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                       class="btn btn--primary btn--lg" target="_blank" rel="noopener" data-track="whatsapp-hero">
+                        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                        Agendar pelo WhatsApp
+                    </a>
+                    <a href="#atendimentos" class="btn btn--ghost btn--lg">
+                        Ver atendimentos
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                    </a>
+                </div>
 
-        <p>
-            Olá, me chamo <strong>Vitoria Raiane Scheffler</strong> e sou fisioterapeuta,
-            formada pela <strong>Universidade Federal do Rio Grande do Norte</strong>, com foco na
-            reabilitação musculoesquelética e no cuidado individualizado de cada paciente.
-        </p>
-
-        <p>
-            Possuo especialização em <strong>Fisioterapia Traumato-Ortopédica</strong> pela
-            Pontifícia Universidade Católica do Paraná, fortalecendo minha atuação clínica
-            com base científica, segurança e eficácia nos tratamentos.
-        </p>
-
-        <p>fisiovs.digitalvs.com.br
-            Também sou técnica em <strong>Massoterapia</strong>, formação que complementa
-            minha prática com terapias manuais, escuta ativa e uma abordagem humanizada,
-            sempre voltada ao bem-estar, funcionalidade e qualidade de vida.
-        </p>
-    </div>
-</section>
-
-<!-- SERVIÇOS -->
-<section id="servicos" class="servicos-section">
-    <div class="container">
-        <h2 class="reveal">Serviços</h2>
-
-        <div class="servicos-grid">
-            <div class="card reveal">
-                <h3>Fisioterapia Ortopédica</h3>
-                <p>Tratamento de lesões musculares, articulares e dores crônicas.</p>
+                <ul class="hero__trust" aria-label="Formação">
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg> Graduada pela UFRN</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg> Especialista pela PUCPR</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg> Técnica em Massoterapia</li>
+                </ul>
             </div>
 
-            <div class="card reveal">
-                <h3>Reabilitação Funcional</h3>
-                <p>Recuperação de movimentos e melhora da funcionalidade.</p>
-            </div>
+            <div class="hero__media">
+                <div class="hero__arch">
+                    <picture>
+                        <source type="image/webp"
+                                srcset="assets/img/opt/vitoria-scheffler-fisioterapeuta-480.webp 480w, assets/img/opt/vitoria-scheffler-fisioterapeuta-818.webp 818w"
+                                sizes="(max-width: 900px) 80vw, 460px">
+                        <img src="assets/img/opt/vitoria-scheffler-fisioterapeuta-818.jpg"
+                             srcset="assets/img/opt/vitoria-scheffler-fisioterapeuta-480.jpg 480w, assets/img/opt/vitoria-scheffler-fisioterapeuta-818.jpg 818w"
+                             sizes="(max-width: 900px) 80vw, 460px"
+                             width="818" height="1024" fetchpriority="high"
+                             alt="Vitória Scheffler, fisioterapeuta em Ivoti, de jaleco branco e braços cruzados">
+                    </picture>
+                </div>
 
-            <div class="card reveal">
-                <h3>Pós-operatório</h3>
-                <p>Reabilitação segura e progressiva após cirurgias.</p>
-            </div>
+                <div class="hero__badge">
+                    <span class="hero__badge-icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>
+                    <span>
+                        <strong>Atendimento em casa</strong>
+                        <small>Sem deslocamento para você</small>
+                    </span>
+                </div>
 
-            <div class="card reveal">
-                <h3>Pilates</h3>
-                <p>Fortalecimento, postura, mobilidade e qualidade de vida.</p>
+                <!-- IMPORTANTE: substitua XXXXXX pelo número de registro no CREFITO-5 -->
+                <div class="hero__crefito">CREFITO-5 XXXXXX-F</div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- CTA / CONTATO -->
-<section id="contato" class="cta reveal">
-    <h2>Agende seu atendimento em Presidente Lucena e região</h2> 
-    
-    <p>
-        Atendimento domiciliar em Presidente Lucenae região.
-    </p>
+    <!-- SOBRE -->
+    <section id="sobre" class="section about">
+        <div class="container about__inner">
+            <div class="about__intro reveal">
+                <p class="kicker">Sobre mim</p>
+                <h2 class="section__title">Cuidado próximo, com base científica</h2>
+                <p>
+                    Olá! Me chamo <strong>Vitória Raiane Scheffler</strong> e sou fisioterapeuta formada pela
+                    <strong>Universidade Federal do Rio Grande do Norte (UFRN)</strong>, com foco na
+                    reabilitação musculoesquelética e no cuidado individualizado de cada paciente.
+                </p>
+                <p>
+                    Sou especialista em <strong>Fisioterapia Traumato-Ortopédica</strong> pela Pontifícia
+                    Universidade Católica do Paraná (PUCPR), o que fortalece minha atuação clínica com
+                    segurança e eficácia. Também sou técnica em <strong>Massoterapia</strong>, formação que
+                    complementa minha prática com terapias manuais e uma escuta atenta.
+                </p>
+                <p>
+                    Atendendo em domicílio, consigo adaptar o tratamento à sua rotina e ao seu ambiente —
+                    e orientar exercícios que você realmente vai conseguir fazer em casa.
+                </p>
+                <a href="#contato" class="link-arrow">
+                    Fale comigo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </a>
+            </div>
 
-    <p>
-        Entre em contato e dê o primeiro passo para cuidar da sua saúde.
-    </p>
+            <ol class="timeline reveal" aria-label="Formação acadêmica">
+                <li>
+                    <span class="timeline__icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+                    <div>
+                        <p class="timeline__label">Graduação</p>
+                        <h3>Fisioterapia</h3>
+                        <p>Universidade Federal do Rio Grande do Norte — UFRN</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="timeline__icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span>
+                    <div>
+                        <p class="timeline__label">Especialização</p>
+                        <h3>Fisioterapia Traumato-Ortopédica</h3>
+                        <p>Pontifícia Universidade Católica do Paraná — PUCPR</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="timeline__icon"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg></span>
+                    <div>
+                        <p class="timeline__label">Formação técnica</p>
+                        <h3>Massoterapia</h3>
+                        <p>Terapias manuais aplicadas ao tratamento</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
 
-    <div class="cta-icons">
-        <a href="https://wa.me/555196677041?text=Ol%C3%A1,%20vim%20pelo%20site%20da%20FisioVS%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
-           target="_blank"
-           aria-label="Falar no WhatsApp"
-           class="cta-icon whatsapp">
-            <i class="bi bi-whatsapp"></i>
-        </a>
+    <!-- ATENDIMENTOS -->
+    <section id="atendimentos" class="section services">
+        <div class="container">
+            <header class="section__head reveal">
+                <p class="kicker">Atendimentos</p>
+                <h2 class="section__title">Como posso te ajudar</h2>
+                <p class="section__lead">
+                    Cada tratamento começa com uma avaliação completa e segue um plano feito para você,
+                    com objetivos claros e acompanhamento da sua evolução.
+                </p>
+            </header>
 
-        <a href="https://instagram.com/fisio_scheffler"
-           target="_blank"
-           aria-label="Instagram"
-           class="cta-icon instagram">
-            <i class="bi bi-instagram"></i>
-        </a>
+            <div class="services__grid">
+                <article class="service reveal">
+                    <span class="service__icon"><svg class="icon" aria-hidden="true"><use href="#i-bone"/></svg></span>
+                    <h3>Fisioterapia Ortopédica</h3>
+                    <p>Tratamento de lesões musculares, articulares e dores crônicas, unindo exercício terapêutico e terapia manual.</p>
+                    <ul class="service__list">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dor lombar e cervical</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dores no ombro, joelho e quadril</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Tendinites e entorses</li>
+                    </ul>
+                </article>
 
-        <a href="mailto:vitoria.scheffler.048@gmail.com"
-           aria-label="Enviar email"
-           class="cta-icon email">
-            <i class="bi bi-envelope-fill"></i>
-        </a>
-    </div>
-</section>
+                <article class="service reveal">
+                    <span class="service__icon"><svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg></span>
+                    <h3>Pós-operatório</h3>
+                    <p>Reabilitação segura e progressiva após cirurgias ortopédicas, respeitando cada fase da recuperação.</p>
+                    <ul class="service__list">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Controle de dor e inchaço</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Ganho de movimento e força</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Retorno às atividades</li>
+                    </ul>
+                </article>
 
-<!-- BOTÃO WHATSAPP -->
-<a href="https://wa.me/555196677041?text=Ol%C3%A1,%20vim%20pelo%20site%20da%20FisioVS%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
-   class="whatsapp-fixo bi bi-whatsapp"
-   target="_blank"
-   aria-label="Falar no WhatsApp">
-</a>
+                <article class="service reveal">
+                    <span class="service__icon"><svg class="icon" aria-hidden="true"><use href="#i-walk"/></svg></span>
+                    <h3>Reabilitação Funcional</h3>
+                    <p>Recuperação de movimentos e da independência para as tarefas do dia a dia.</p>
+                    <ul class="service__list">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Equilíbrio e marcha</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mobilidade e autonomia</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Prevenção de quedas</li>
+                    </ul>
+                </article>
 
-<!-- FOOTER -->
+                <article class="service reveal">
+                    <span class="service__icon"><svg class="icon" aria-hidden="true"><use href="#i-pilates"/></svg></span>
+                    <h3>Pilates</h3>
+                    <p>Exercícios orientados para fortalecimento, postura, mobilidade e qualidade de vida.</p>
+                    <ul class="service__list">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Fortalecimento do core</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Postura e flexibilidade</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Consciência corporal</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona" class="section steps">
+        <div class="container steps__inner">
+            <header class="section__head section__head--left reveal">
+                <p class="kicker kicker--light">Atendimento domiciliar</p>
+                <h2 class="section__title">Fisioterapia que vai até você</h2>
+                <p class="section__lead">
+                    Sem trânsito, sem sala de espera. Ideal para quem está em pós-operatório,
+                    tem dificuldade de locomoção ou simplesmente prefere a praticidade de ser
+                    atendido em casa.
+                </p>
+            </header>
+
+            <ol class="steps__list">
+                <li class="step reveal">
+                    <span class="step__num">01</span>
+                    <h3>Contato</h3>
+                    <p>Você me chama no WhatsApp, conta o que está sentindo e combinamos o melhor horário.</p>
+                </li>
+                <li class="step reveal">
+                    <span class="step__num">02</span>
+                    <h3>Avaliação</h3>
+                    <p>Na primeira visita faço uma avaliação completa: histórico, exames e testes de movimento.</p>
+                </li>
+                <li class="step reveal">
+                    <span class="step__num">03</span>
+                    <h3>Plano individual</h3>
+                    <p>Definimos juntos os objetivos e o plano de tratamento adequado ao seu caso.</p>
+                </li>
+                <li class="step reveal">
+                    <span class="step__num">04</span>
+                    <h3>Acompanhamento</h3>
+                    <p>Sessões em casa, com reavaliações e orientações para você seguir evoluindo.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- REGIÃO ATENDIDA -->
+    <section id="regiao" class="region">
+        <div class="container region__inner reveal">
+            <div>
+                <p class="kicker kicker--light">Onde atendo</p>
+                <h2 class="section__title">Atendimento em casa, perto de você</h2>
+                <p class="section__lead">Atendo em casa nas cidades abaixo e arredores. Mora em outra cidade próxima? Me chame no WhatsApp e consultamos a disponibilidade.</p>
+            </div>
+            <ul class="region__list" aria-label="Cidades atendidas">
+                <li class="region__main"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Ivoti</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Dois Irmãos</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Estância Velha</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Presidente Lucena</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Lindolfo Collor</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Linha Nova</li>
+                <li class="region__more">e região</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section id="duvidas" class="section faq">
+        <div class="container faq__inner">
+            <header class="section__head section__head--left reveal">
+                <p class="kicker">Dúvidas frequentes</p>
+                <h2 class="section__title">Perguntas comuns</h2>
+                <p class="section__lead">Não encontrou sua dúvida? Me mande uma mensagem.</p>
+                <a href="https://wa.me/555196677041?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida."
+                   class="btn btn--outline" target="_blank" rel="noopener" data-track="whatsapp-faq">
+                    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                    Tirar dúvida
+                </a>
+            </header>
+
+            <div class="faq__list reveal">
+                <details>
+                    <summary>Preciso de encaminhamento médico para fazer fisioterapia?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+                    <p>Não. O fisioterapeuta tem autonomia para avaliar e tratar. Se você tiver exames, laudos ou orientações do seu médico, eles ajudam a montar o tratamento — tenha-os em mãos na primeira consulta.</p>
+                </details>
+                <details>
+                    <summary>Como funciona o atendimento domiciliar?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+                    <p>Você agenda pelo WhatsApp e eu vou até a sua casa em Ivoti ou região. A primeira sessão é uma avaliação completa; a partir dela é definido um plano de tratamento individual.</p>
+                </details>
+                <details>
+                    <summary>O que acontece na primeira consulta?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+                    <p>Uma conversa sobre seu histórico e queixa, análise de exames, se houver, e testes de movimento, força e dor. Ao final você recebe a explicação do que foi encontrado e a proposta de tratamento.</p>
+                </details>
+                <details>
+                    <summary>Quais regiões são atendidas?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+                    <p>Ivoti, Dois Irmãos, Estância Velha, Presidente Lucena, Lindolfo Collor, Linha Nova e região. Envie uma mensagem pelo WhatsApp informando seu endereço para confirmar a disponibilidade.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section contact">
+        <div class="container">
+            <div class="contact__card reveal">
+                <img src="assets/img/opt/logo-vs-light.png" alt="" width="60" height="82" class="contact__mark" loading="lazy">
+                <h2 class="section__title">Agende sua avaliação em Ivoti e região</h2>
+                <p class="section__lead">Dê o primeiro passo para cuidar da sua saúde. Respondo pessoalmente cada mensagem.</p>
+
+                <a href="https://wa.me/555196677041?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+                   class="btn btn--light btn--lg" target="_blank" rel="noopener" data-track="whatsapp-contato">
+                    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                    Conversar no WhatsApp
+                </a>
+
+                <ul class="contact__list">
+                    <li>
+                        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                        <a href="https://wa.me/555196677041" target="_blank" rel="noopener">(51) 9667-7041</a>
+                    </li>
+                    <li>
+                        <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+                        <a href="https://instagram.com/fisio_scheffler" target="_blank" rel="noopener">@fisio_scheffler</a>
+                    </li>
+                    <li>
+                        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                        <a href="mailto:vitoria.scheffler.048@gmail.com">vitoria.scheffler.048@gmail.com</a>
+                    </li>
+                    <li>
+                        <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                        <a href="#regiao">Ivoti, Dois Irmãos, Presidente Lucena e região</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- RODAPÉ -->
 <footer class="footer">
-    <div class="container footer-content">
-        <p>
-            © <span id="year"></span> FisioVS — Desenvolvido por <strong>DigitalVS</strong>
+    <div class="container footer__inner">
+        <div class="footer__brand">
+            <img src="assets/img/opt/logo-vs-light.png" alt="" width="30" height="41" loading="lazy">
+            <div>
+                <strong>Vitória Raiane Scheffler</strong>
+                <span>Fisioterapeuta · CREFITO-5 XXXXXX-F</span>
+            </div>
+        </div>
+        <nav class="footer__nav" aria-label="Rodapé">
+            <a href="#sobre">Sobre</a>
+            <a href="#atendimentos">Atendimentos</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#duvidas">Dúvidas</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <p class="footer__copy">
+            © <span id="year">2026</span> FisioVS · Fisioterapia domiciliar em Ivoti (RS) e região<br>
+            Desenvolvido por <strong>DigitalVS</strong>
         </p>
     </div>
 </footer>
 
-<script src="assets/js/script.js"></script>
+<!-- WhatsApp flutuante -->
+<a href="https://wa.me/555196677041?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+   class="wa-float" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" data-track="whatsapp-flutuante">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+</a>
+
+<script src="assets/js/script.js" defer></script>
 </body>
 </html>
