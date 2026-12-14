@@ -11,7 +11,7 @@ Site estático (HTML + CSS + JS, sem build) em https://fisiovs.digitalvs.com.br/
 - `sitemap.xml`, `robots.txt`, `site.webmanifest`, `favicon.ico`, `404.html`
 
 ## Próximos passos
-- [ ] Trocar `CREFITO-5 XXXXXX-F` (2 lugares no index.html) pelo registro real
+- [x] Trocar `CREFITO-5 XXXXXX-F` (2 lugares no index.html) pelo registro real
 - [ ] Testar o link do WhatsApp; se não abrir, adicionar um 9 no início do número (55 51 9 9667-7041) em todos os links
 - [ ] Revisão dos textos (serviços e perguntas frequentes) pela Vitória
 - [ ] Criar o Perfil da Empresa no Google (ver abaixo)
